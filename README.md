@@ -41,7 +41,7 @@ Este projeto foi desenvolvido com:
 
 ## 📸 Preview do Projeto
 
-![Preview do TabWise](./img/tab_wise.png)
+![Preview do TabWise](./tab_wise.png)
 
 > Interface principal do sistema de gerenciamento de abas.
 
